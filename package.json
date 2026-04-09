@@ -1,0 +1,19 @@
+{
+  "name": "product-price-scraper",
+  "version": "1.0.0",
+  "description": "A simple Node.js scraper to extract product name and price from Amazon or Flipkart",
+  "main": "scraper.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node scraper.js --watch",
+    "once": "node scraper.js",
+    "watch": "node scraper.js --watch"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^17.4.1"
+  }
+}
